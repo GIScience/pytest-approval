@@ -152,7 +152,7 @@ BINARY_EXTENSIONS: list[str] = [
     ".jpeg",
     ".jpg",
     ".parquet",
-    # ".pdf",
+    ".pdf",
     ".png",
 ]
 

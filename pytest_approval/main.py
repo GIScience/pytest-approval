@@ -124,6 +124,23 @@ def verify_image(
     )
 
 
+def verify_pdf(
+    data: bytes,
+    *,
+    extension: Literal[".pdf"],
+    report_always: bool = False,
+) -> bool:
+    """Verify pdf."""
+    return _verify(
+        data,
+        extension,
+        binary=True,
+        pdf=True,
+        report_always=report_always,
+        compare=compare_files,
+    )
+
+
 if PIL_AVAILABLE:
 
     def _pillow_image_to_bytes(image: Image.Image, extension: str) -> bytes:
