@@ -1,15 +1,15 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    # Ruff version.
-    rev: v0.16.7
+    rev: v0.17.6
     hooks:
-      # Run the linter.
       - id: ruff-check
-      # Run the formatter.
       - id: ruff-format
         args: ["--check", "--diff"]
   - repo: https://github.com/astral-sh/uv-pre-commit
-    # uv version.
-    rev: 0.12.13
+    rev: 0.13.12
     hooks:
       - id: uv-lock
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: v1.0.0
+    hooks:
+      - id: ty
