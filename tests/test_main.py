@@ -73,7 +73,7 @@ def test_verify_multiple_calls():
         {
             "pycharm": {
                 "commands": [
-                    REPORTERS["pycharm"]["commands"][0],
+                    REPORTERS["pycharm"]["commands"][0],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -81,7 +81,7 @@ def test_verify_multiple_calls():
         {
             "pycharm": {
                 "commands": [
-                    REPORTERS["pycharm"]["commands"][2],
+                    REPORTERS["pycharm"]["commands"][2],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -89,7 +89,7 @@ def test_verify_multiple_calls():
         {
             "pycharm": {
                 "commands": [
-                    REPORTERS["pycharm"]["commands"][3],
+                    REPORTERS["pycharm"]["commands"][3],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -97,7 +97,7 @@ def test_verify_multiple_calls():
         {
             "pycharm": {
                 "commands": [
-                    REPORTERS["pycharm"]["commands"][4],
+                    REPORTERS["pycharm"]["commands"][4],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -105,7 +105,7 @@ def test_verify_multiple_calls():
         {
             "pycharm": {
                 "commands": [
-                    REPORTERS["pycharm"]["commands"][5],
+                    REPORTERS["pycharm"]["commands"][5],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -113,7 +113,7 @@ def test_verify_multiple_calls():
         {
             "code": {
                 "commands": [
-                    REPORTERS["code"]["commands"][0],
+                    REPORTERS["code"]["commands"][0],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -121,7 +121,7 @@ def test_verify_multiple_calls():
         {
             "code": {
                 "commands": [
-                    REPORTERS["code"]["commands"][1],
+                    REPORTERS["code"]["commands"][1],  # ty: ignore[not-subscriptable]
                 ],
                 "binary": True,
             }
@@ -146,7 +146,7 @@ def test_verify_pycharm_reporter_w_absolute_path(monkeypatch):
     reporters = {
         "pycharm": {
             "commands": [
-                REPORTERS["pycharm"]["commands"][1],
+                REPORTERS["pycharm"]["commands"][1],  # ty: ignore[not-subscriptable]
             ],
             "binary": True,
         }

@@ -356,7 +356,7 @@ def _report(received: Path, approved: Path, binary: bool, image: bool, pdf: bool
     else:
         reporters = REPORTERS
     commands = [r["commands"] for r in reporters.values()]
-    for command in list(chain.from_iterable(commands)):
+    for command in list(chain.from_iterable(commands)):  # ty: ignore[invalid-argument-type]
         command = [c.replace("%received", str(received)) for c in command]
         command = [c.replace("%approved", str(approved)) for c in command]
         try:
