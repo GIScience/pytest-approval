@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.19.0
+
+* upgrade dependencies
+
 ## 0.18.1
 
 * tests: re-approve plotly report always in CI test (8fad617)
