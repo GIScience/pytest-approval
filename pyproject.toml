@@ -88,3 +88,6 @@ select = [
 
 [tool.uv.build-backend]
 module-root = ""
+
+[tool.uv]
+add-bounds = "major"
